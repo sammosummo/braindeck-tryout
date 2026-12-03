@@ -7,15 +7,19 @@ browser: <https://crackedbassoon.com/braindeck-tryout/>
    the instructions are spoken as well as shown.
 2. The battery (`facial-memory-en`, or `facial-memory-es` for Spanish) and the
    task (Facial Memory) are already chosen.
-3. Type a participant ID of one to three capital letters followed by two to
-   five digits, for example `TRY01`, press **Start Run**, then press
+3. Type a participant ID of letters and digits, for example `TRY01`, press
+   **Start Run**, then press
    **Begin run 1** in the box that opens; the test starts only then.
    Use a new ID for each try: this build holds only the first set of faces.
 4. Learn 20 faces, then answer **Yes** or **No** for 80 faces by clicking,
-   touching, or pressing the left and right arrow keys.
+   touching, or pressing the left and right arrow keys. As in Charlie 3, each
+   of the 20 faces you learned appears twice among the 80: once in the first
+   40 and once in the last 40.
+
+The page scales to fit the browser window.
 
 This try-out sends nothing anywhere: results stay in your browser. If the page
 reloads in the middle of a run, enter the same ID and press **Start Run** to
 carry on where you left off.
 
-Built from BrainDeck 0.2.0 (commit 4fe3613), 23 November 2026.
+Built from BrainDeck 0.2.0 (commit 13f3e9b), 3 December 2026.
