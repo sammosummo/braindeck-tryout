@@ -4,7 +4,8 @@ A prototype facial memory test for the Glahn and Mathias labs, running in a web
 browser: <https://crackedbassoon.com/braindeck-tryout/>
 
 1. Use a laptop or tablet with Chrome, Safari or Firefox. Turn the sound on:
-   the instructions are spoken as well as shown.
+   the instructions are spoken as well as shown, and **Hear again** plays
+   them again.
 2. The battery (`facial-memory-en`, or `facial-memory-es` for Spanish) and the
    task (Facial Memory) are already chosen.
 3. Type a participant ID of letters and digits, for example `TRY01`, press
@@ -22,4 +23,4 @@ This try-out sends nothing anywhere: results stay in your browser. If the page
 reloads in the middle of a run, enter the same ID and press **Start Run** to
 carry on where you left off.
 
-Built from BrainDeck 0.2.0 (commit 13f3e9b), 3 December 2026.
+Built from BrainDeck 0.2.0 (commit 2106b8a), 4 December 2026.
