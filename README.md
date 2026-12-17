@@ -25,4 +25,4 @@ This try-out sends nothing anywhere: results stay in your browser. If the page
 reloads in the middle of a run, enter the same ID and press **Start Run** to
 carry on where you left off.
 
-Built from BrainDeck 0.2.0 (commit 7e9238c), 16 December 2026.
+Built from BrainDeck 0.2.0 (commit f2e86c7), 17 December 2026.
